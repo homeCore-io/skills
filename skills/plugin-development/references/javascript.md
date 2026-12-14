@@ -234,7 +234,7 @@ Things the SDK leaves to you:
 | Own screens | `ui.findDir(__dirname)` then `withUiDir(dir, version)` |
 | Stop | `async onStop()` |
 | Logs | `enableLogForwarding('info')`, then `logInfo/logWarn/logError(msg, fields)` |
-| Other devices | `subscribeState(id)` with `onState(deviceId, state)` |
+| Other devices | `subscribeState(id)` with `onState(deviceId, state)` for whole states and `onStatePartial(deviceId, patch)` for partial updates (0.4.16) |
 
 Pictures the plugin keeps and async action handlers are Rust only. A file
 sent to an action (0.4.7) reaches the action as a local `file_path` param, as
