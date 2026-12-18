@@ -9,6 +9,7 @@ step by step, and people can read them as they are.
 | [dev-environment](skills/dev-environment/SKILL.md) | Setting up to work on homeCore: the toolchain, the workspace, building and running core and the app, a safe sandbox, tests and CI |
 | [install-and-setup](skills/install-and-setup/SKILL.md) | Installing and setting up homeCore: Docker or a binary, configuration, plugins from the Catalog, plugin runtimes, people and access, backups and upgrades |
 | [plugin-development](skills/plugin-development/SKILL.md) | Writing a plugin in Rust, Python, JavaScript or .NET: devices, actions, settings, screens, testing and releasing |
+| [espresense-tuning](skills/espresense-tuning/SKILL.md) | Room presence from ESPresense: wrong room or none, flipping between rooms, calibrating phones, evening out the nodes, reach, saving node settings, a hung node |
 
 Each skill is a `SKILL.md` with the steps, and a `references/` folder with
 detail it points to. They link to the docs at https://homecore.io/docs/ for the
