@@ -243,7 +243,8 @@ The SDK is synchronous, on paho-mqtt's `loop_forever()`.
 | Own screens | `ui.find_dir(__file__)` then `with_ui_dir(dir, version)` |
 | Stop | `on_stop()`; the SDK handles SIGTERM and Ctrl-C when `run()` is on the main thread |
 | Logs | `enable_log_forwarding(min_level="INFO")`; core's log-level changes set the root logger |
-| Other devices | `subscribe_state(id)` with `on_state(device_id, state)` |
+| Other devices | `subscribe_state(id)` with `on_state(device_id, state)` for whole states and `on_state_partial(device_id, patch)` for partial updates (0.5.15) |
+| The house's time zone | `time_zone`, and `on_time_zone(name)` when it is heard or changes (0.5.15) |
 
 Files sent to actions, pictures the plugin keeps and async action handlers
 are Rust only.

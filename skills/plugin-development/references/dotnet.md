@@ -257,7 +257,7 @@ Things the SDK leaves to you:
 | Own screens | `Ui.FindDir()` then `client.WithUiDir(dir, version)`, before `EnableManagementAsync` |
 | Stop | `client.OnStop = () => Task` |
 | Logs | `client.EnableLogForwarding(LogLevel.Information)` with `loggingBuilder.AddHomeCore(client, level)`, or `ForwardLogAsync` |
-| Other devices | `SubscribeStateAsync(id)` with `OnState` |
+| Other devices | `SubscribeStateAsync(id)` with `OnState` for whole states and `OnStatePartial` for partial updates (0.4.14) |
 
 Files sent to actions, pictures the plugin keeps and async action handlers
 are Rust only.

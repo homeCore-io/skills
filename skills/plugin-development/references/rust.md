@@ -389,7 +389,7 @@ What to notice:
 | Register | `register_device_full(id, name, Some(device_type), area, capabilities)`; `register_device_typed`; `register_device_detailed` with `DeviceHardware` |
 | Schema | `register_device_schema(id, &DeviceSchema)` or `register_device_schema_json(id, &Value)`; `device_actions::with_actions(&schema, actions)` adds device actions |
 | Subscribe to commands | `subscribe_commands(id)` |
-| State | `publish_state` (whole, retained), `publish_state_partial` (merge patch), and `_for_command` / `_with_change` variants that record what caused the change |
+| State | `publish_state` (whole, retained), `publish_state_partial` (only the keys given; a null stays a null; `removal_patch([...])` removes names you retired), and `_for_command` / `_with_change` variants that record what caused the change |
 | Availability | `publish_availability(id, online)` |
 | Capability manifest | `.with_capabilities(Capabilities { spec: "1", plugin_id: "" (SDK fills it), actions, api_scopes })` |
 | Immediate action | `.with_custom_handler(\|cmd\| -> Option<Value>)` (must not block) or `.with_async_handler(\|cmd\| -> Option<AsyncActionFuture>)` for one that talks to a device |
